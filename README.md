@@ -1,5 +1,6 @@
 # AtomBalmEscape
 
+Atom Balm Escape (ABE) is an experimental serialization technique that uses alternative string delimiters within JSON-style structures to reduce escaping complexity, inference overhead and content-reproduction errors in large language model outputs.
 
 
 ## Getting started
