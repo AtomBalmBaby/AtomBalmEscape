@@ -23,6 +23,7 @@ ABE-1 is an experimental draft, not a standard or production-ready transport. Sq
 - [Specification](SPECIFICATION.md): syntax, collision rules and validation.
 - [Reference implementation](reference/README.md): Python prototype and conformance tests.
 - [Design history](docs/DESIGN_HISTORY.md): motivation, earlier experiments and next steps.
+- [Research findings and live integration](docs/RESEARCH_AND_INTEGRATION.md): v7a/v7b analysis, Moriarty pilot and adaptive instruction calibration.
 - [Benchmarks](benchmarks/README.md): existing scripts and future experiments.
 - [Results](results/README.md): original machine-readable evidence.
 - [Authors](AUTHORS.md): project origin and contributions.
